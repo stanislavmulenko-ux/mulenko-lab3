@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Муленко Станіслав">
+  <title>Лабораторна робота №3 – JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <h1>Вертикальна галерея зображень</h1>
+    <p>Лабораторна робота №3, варіант 2</p>
+  </header>
+
+  <main id="content">
+    <!-- Галерея: список зображень -->
+    <section id="gallery-box">
+      <h2>Галерея</h2>
+      <p class="hint">Клацніть на зображення, щоб вибрати його.</p>
+      <div id="gallery">
+        <img src="images/1.jpg" alt="Гори" width="200" height="130">
+        <img src="images/2.jpg" alt="Море" width="200" height="130">
+        <img src="images/3.jpg" alt="Ліс" width="200" height="130">
+        <img src="images/4.jpg" alt="Поле" width="200" height="130">
+        <img src="images/5.jpg" alt="Місто" width="200" height="130">
+      </div>
+    </section>
+
+    <!-- Панель керування -->
+    <section id="controls">
+      <h2>Керування</h2>
+      <p>Вибране зображення: <b id="selected-name">немає</b></p>
+
+      <div class="buttons">
+        <button type="button" id="btn-up">&#9650; Вгору</button>
+        <button type="button" id="btn-down">&#9660; Вниз</button>
+      </div>
+
+      <form id="props">
+        <label for="img-width">Ширина (px):</label>
+        <input type="number" id="img-width" min="20" max="600">
+
+        <label for="img-height">Висота (px):</label>
+        <input type="number" id="img-height" min="20" max="600">
+
+        <label for="img-border">Товщина рамки (px):</label>
+        <input type="number" id="img-border" min="0" max="30">
+
+        <label for="img-alt">Альтернативний текст (alt):</label>
+        <input type="text" id="img-alt">
+
+        <button type="submit">Застосувати</button>
+      </form>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2026 Муленко Станіслав, група КІУКІу-25-1</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

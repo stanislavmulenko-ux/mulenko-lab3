@@ -1,0 +1,112 @@
+/* Стилі сторінки. Лабораторна робота №3, варіант 2 */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333333;
+  background-color: #f4f6f8;
+}
+
+#header, #footer {
+  background-color: #1f4e79;
+  color: #ffffff;
+  text-align: center;
+  padding: 5px 20px;
+}
+
+#header h1 {
+  margin: 10px 0 0;
+}
+
+#content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 80%;
+  margin: 20px auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 10px 20px 20px;
+  border-radius: 6px;
+}
+
+h2 {
+  color: #1f4e79;
+  border-bottom: 2px solid #1f4e79;
+  padding-bottom: 4px;
+}
+
+.hint {
+  color: #777777;
+  font-style: italic;
+}
+
+/* Вертикальна галерея */
+#gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+#gallery img {
+  border: 2px solid #cccccc;
+  cursor: pointer;
+}
+
+/* Вибране зображення */
+#gallery img.selected {
+  outline: 4px solid #ff9800;
+  outline-offset: 2px;
+}
+
+#controls {
+  flex: 1;
+  position: sticky;
+  top: 20px;
+}
+
+.buttons button,
+#props button {
+  padding: 8px 16px;
+  margin: 0 5px 10px 0;
+  font-size: 16px;
+  background-color: #1f4e79;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttons button:hover,
+#props button:hover {
+  background-color: #2e75b6;
+}
+
+button:disabled {
+  background-color: #aaaaaa !important;
+  cursor: not-allowed !important;
+}
+
+#props label {
+  display: block;
+  margin-top: 8px;
+}
+
+#props input {
+  width: 200px;
+  padding: 4px;
+  margin-bottom: 4px;
+}
+
+#props button {
+  display: block;
+  margin-top: 12px;
+}
+
+#message {
+  color: #388e3c;
+  font-weight: bold;
+}
